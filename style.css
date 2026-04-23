@@ -1,0 +1,191 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+/* BODY CENTER */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;   /* 👈 change this */
+  padding-top: 60px;         /* 👈 push everything down */
+  background: linear-gradient(to right, #dfe9f3, #ffffff);
+}
+
+/* MAIN WRAPPER */
+.main {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* 👈 this centers everything inside */
+}
+/* DROPDOWN */
+.movie-selection {
+  width: 100%;
+  max-width: 900px;   /* 👈 match container feel */
+  display: flex;
+
+  margin-bottom: 25px;
+  margin-right: 80px;
+}
+.movie-selection label {
+  font-weight: 600;
+  margin-right: 10px;
+}
+
+.selectMovie {
+  padding: 8px 12px;
+  margin-left: 10px;
+}
+
+/* CONTAINER */
+.container {
+  display: flex;
+  gap: 60px;
+}
+
+/* LEFT SIDE */
+.seat-container {
+  background: #e9edf1;
+  padding: 40px;
+  border-radius: 15px;
+}
+
+/* SCREEN */
+.screen {
+  background: #444;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  margin-bottom: 30px;
+  border-radius: 8px;
+  font-size: 18px;
+}
+
+/* ROW */
+.row {
+  display: flex;
+  justify-content: center;
+}
+
+/* SEATS */
+.seat {
+  width: 35px;
+  height: 35px;
+  background: white;
+  border: 1px solid #ccc;
+  margin: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+  position: relative;
+}
+.main .container.seat ::after{
+  content: "";
+    height: 23px;
+    width: 20px;
+    border: 1px solid #bdbdbd;
+    position: absolute;
+    left: 50%;
+    top: 29%;
+    transform: translate(-50%, -50%);
+    background-color: rgb(204, 0, 41);
+    border-radius: 2px 2px;
+    transition: 0.3s ease background-color;
+}
+
+/* HOVER */
+.seat:hover {
+  background: #d1e7ff;
+}
+
+/* SELECTED */
+.seat.selected {
+  background: #2de69c;
+}
+
+/* OCCUPIED */
+.seat.occupied {
+  background: #b9b2b2;
+  cursor: not-allowed;
+}
+
+/* RIGHT PANEL */
+.details {
+  background: white;
+  padding: 30px;
+  width: 320px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* TEXT */
+.details h3 {
+  margin-top: 15px;
+  color: #555;
+}
+
+.details p {
+  margin: 5px 0;
+  font-weight: bold;
+}
+
+/* SELECTED BOX */
+#selectedSeatsHolder {
+  min-height: 50px;
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-top: 5px;
+}
+
+/* BUTTONS */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* CONTINUE */
+#continueBtn {
+  background: #4CAF50;
+  color: white;
+}
+
+/* CANCEL */
+#cancelBtn {
+  background: red;
+  color: white;
+}
+/* LEGEND CONTAINER */
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 20px;
+}
+
+/* EACH ITEM */
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* SMALL BOXES IN LEGEND */
+.legend .seat {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  cursor: default; /* 👈 no click */
+}

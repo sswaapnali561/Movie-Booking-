@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Booking App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="main">
+
+        <div class="container">
+            <!-- LEFT SIDE (SEATS) -->
+            <div id="seatCont" class="seat-container">
+                <!-- LEGEND -->
+                <div class="legend">
+                    <div class="legend-item">
+                        <div class="seat"></div>
+                        <span>Available</span>
+                    </div>
+
+                    <div class="legend-item">
+                        <div class="seat selected"></div>
+                        <span>Selected</span>
+                    </div>
+
+                    <div class="legend-item">
+                        <div class="seat occupied"></div>
+                        <span>Occupied</span>
+                    </div>
+                </div>
+                <div class="screen">SCREEN</div>
+                
+                    <div class="row">
+                        <div class="seat"></div>
+                        <div class="seat"></div>
+                        <div class="seat occupied"></div>
+                        <div class="seat"></div>
+                        <div class="seat"></div>
+                    </div>
+
+                    <div class="row">
+                        <div class="seat"></div>
+                        <div class="seat occupied"></div>
+                        <div class="seat"></div>
+                        <div class="seat"></div>
+                        <div class="seat"></div>
+                    </div>
+
+                    <div class="row">
+                        <div class="seat"></div>
+                        <div class="seat"></div>
+                        <div class="seat"></div>
+                        <div class="seat occupied"></div>
+                        <div class="seat"></div>
+                    </div>
+
+                    <div class="row">
+                        <div class="seat"></div>
+                        <div class="seat"></div>
+                        <div class="seat"></div>
+                        <div class="seat"></div>
+                        <div class="seat"></div>
+                    </div>
+
+                </div>
+
+                <!-- RIGHT SIDE (DETAILS) -->
+                <div class="details">
+                    <div class="movie-selection">
+                        <label>Select your movie:</label>
+                        <select class="selectMovie"></select>
+                    </div>
+                    <h3>Movie Name</h3>
+                    <p id="movieName">Flash</p>
+
+                    <h3>Movie Price</h3>
+                    <p>$ <span id="moviePrice">7</span></p>
+
+                    <h3>Selected Seats</h3>
+                    <div id="selectedSeatsHolder">
+                        <span>No seat Selected</span>
+                    </div>
+
+                    <h3>Total</h3>
+                    <p>$ <span id="totalPrice">0</span></p>
+
+                    <button id="continueBtn">Continue</button>
+                    <button id="cancelBtn">Cancel</button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+</body>
+<script src="/movie.js"></script>
+
+</html>
